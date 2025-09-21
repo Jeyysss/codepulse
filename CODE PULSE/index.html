@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CODE PULSE - code, create, conquer</title>
+
+  <!-- Google Material Symbols -->
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@48,400,0,0">
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <nav class="navbar">
+    <a href="#" class="logo">
+      <img src="images/logo.jpg" alt="logo">
+      <h2>CODE PULSE</h2>
+    </a>
+
+    <!-- Menu Button (mobile) -->
+    <span class="menu-btn material-symbols-rounded">menu</span>
+
+    <!-- Navbar links -->
+    <ul class="links">
+      <span class="close-btn material-symbols-rounded">close</span>
+      <li><a href="#">Home</a></li>
+      <li><a href="#">Portfolio</a></li>
+      <li><a href="#">Courses</a></li>
+      <li><a href="#">About us</a></li>
+      <li><a href="#">Contact us</a></li>
+    </ul>
+
+    <button class="login-btn">LOG IN</button>
+  </nav>
+</header>
+
+<!-- Overlay background -->
+<div class="blur-bg-overlay"></div>
+
+<!-- Popup -->
+<div class="form-popup">
+  <!-- Login box -->
+  <div class="form-box login">
+    <span class="close-btn material-symbols-rounded">close</span>
+
+    <!-- Left -->
+    <div class="form-details">
+      <h2>Welcome Back</h2>
+      <p>Please log in using your personal information to stay connected with us.</p>
+    </div>
+
+    <!-- Right -->
+    <div class="form-content">
+      <h2>LOGIN</h2>
+      <form action="#">
+        <div class="input-field">
+          <label for="login-email">Email</label>
+          <input id="login-email" type="text" required> 
+        </div>
+        <div class="input-field">
+          <label for="login-password">Password</label>
+          <input id="login-password" type="password" required>
+        </div>
+        <a href="#" class="forgot-pass">Forgot password?</a>
+        <button type="submit">Log In</button>
+      </form>
+      <div class="bottom-link">
+        Don’t have an account? <a href="#" id="signup-link">Signup</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Signup box -->
+  <div class="form-box signup">
+    <span class="close-btn material-symbols-rounded">close</span>
+
+    <!-- Left -->
+    <div class="form-details">
+      <h2>Create Account</h2>
+      <p>To become a part of our community, please sign up using your personal information.</p>
+    </div>
+
+    <!-- Right -->
+    <div class="form-content">
+      <h2>SIGNUP</h2>
+      <form action="#">
+        <div class="input-field">
+          <label for="signup-email">Enter your Email</label>
+          <input id="signup-email" type="text" required> 
+        </div>
+        <div class="input-field">
+          <label for="signup-password">Create Password</label>
+          <input id="signup-password" type="password" required>
+        </div>
+        <div class="policy-text">
+          <input type="checkbox" id="policy">
+          <label for="policy">I agree to the <a href="#">Terms & Conditions</a></label>
+        </div>
+        <button type="submit">Sign Up</button>
+      </form>
+      <div class="bottom-link">
+        Already have an account? <a href="#" id="login-link">Login</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- JS -->
+<script src="script.js"></script>
+</body>
+</html>
